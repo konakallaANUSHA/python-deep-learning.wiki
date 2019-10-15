@@ -2,6 +2,7 @@
 
 **Introduction:**
 This lab documentation is all about the Python basic concepts like the  dictionaries, sets , tuples, lists and also  OOPS concepts along with machine learning concepts such as Naïve Bayes, SVM ,KNN, Linear Regression and Multiple Regression ,K-Means Clustering.
+
 **Objective:**
 The main objective is to   create exposure of Python basic concepts like Lists, Tuples, Dictionary, String operations, Sets, Object Oriented Programming .
 •	To find the longest string from the given input string without repeating characters.
@@ -12,6 +13,7 @@ The main objective is to   create exposure of Python basic concepts like Lists, 
 •	Applying k-means algorithm on the dataset chosen and also visualizing the clusters using matplotlib or the sea born an also calculating the silhouette score.
 •	Summarizing a text file by tokenizing and lemmatization on words and also finding top trigrams and also concatenating the sentences 
 •	To create multi regression on the data set chosen and also evaluating the result using   RMSE and R2.
+
 **Task-1:** 
 Finding the longest substring without repeated characters.
 
@@ -22,6 +24,7 @@ Finding the longest substring without repeated characters.
 •	Then we have the for loop where we go through every characters if it exits add to the set and also the current string, if exists empty the set and current string.
 •	Then check the length of the current string with the longest string if the length of the current string is greater than the longest string update it.
 •	Then we print the longest substring along with its length.
+
 **Task-2:**
 Create a dictionary for the list of tuples using keys as the names and values as subject . 
 
@@ -32,8 +35,10 @@ Create a dictionary for the list of tuples using keys as the names and values as
 •	Then we will check if the key value is already present in the dictionary if it exists then append it to the current value.
 •	And if doesn’t exist then we will add new key value pair to the dictionary.
 •	Then finally we will print the sorted dictionary. 
+
 **Task-3:**
 For the library  management system, we  created Five Classes “Book details”, “Person”, “Librarian”, “Allotment” and “Student”.  We used “Multiple Inheritance” to Create “student” and “Allotment” Classes. Basically we have inherited the “Allotment” from  librarian, then student class is inherited from Person, book details and allotment classes.
+
 **Task-4:** 
 comparison of the clustering algorithms in scikit-learn using beautifulsoups.
 **Approach:**
@@ -45,6 +50,7 @@ comparison of the clustering algorithms in scikit-learn using beautifulsoups.
 •	By specifying the class attribute of the table we are retrieving the table data; and by looping through the collected table data we are pulling headers by using th tags
 •	By looping through rows of table by using tr tags and zipping the data with their headers and appending the obtained data to the table_data[] and exporting the obtained data to csv file.
 
+
 **Task-5:**
 Apply classification algorithms like Naïve bayes and SVM and KNN on chosen dataset.
 Approach:
@@ -52,6 +58,7 @@ Approach:
 •	Then we will be creating an object, based on the required classifier. (Naive Bayes, KNN, SVM)
 •	Then we train the model and then predict the output data.
 •	After that we will compare our predicted data using an accuracy score.
+
 **Task-6:**
 Applying k-means and visualizing the dataset and also calculating the silhouette score.
 Approach:
@@ -59,12 +66,14 @@ Approach:
 •	By pre-processing the data and dealing with null values we are performing the k-means.
 •	By the elbow plot we decided to consider k value as 3.
 •	Evaluated the Silhouette score for the dataset.
+
 **Task-7:**
 Summarizing a text file by tokenizing and lemmatization on words and also finding top trigrams and also concatenating the sentences.
 Approach:
 •	First we are importing the data using beautiful-soups and storing it into file and then applying tokenization, parts of speech, trigrams and lemmatization techniques using nltk librabry.
 •	Then we are extracting the top  trigrams based on their count, and pulling out the sentences which have these top trigrams by comparing the extracted top trigrams with the lines in the file and concatenating those sentences and capitalizing the top-trigrams
 •	Finally displaying the sentences with the trigrams capitalized.
+
 **Task-8:**
 Performing Multiple Regression on the “house.csv” dataset and evaluating the model using RMSE and R2.
 
