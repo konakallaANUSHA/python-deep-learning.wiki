@@ -184,6 +184,12 @@ predicting to the test data and calculating the R^2, RMSE, MSE and MAE values an
 
 ![](https://github.com/konakallaANUSHA/python-deep-learning/blob/master/lab-1/SCREENSHOTS/T8-OP.png)
 
+VIDEO LINKS:
+
+[PART-1](https://youtu.be/wmfZqLuuKzc)
+
+[PART-2](https://youtu.be/MRaZ51igv08)
+
 
 
 
