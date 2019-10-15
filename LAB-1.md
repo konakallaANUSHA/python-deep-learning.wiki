@@ -3,7 +3,7 @@
 ## **Introduction:**
 This lab documentation is all about the Python basic concepts like the  dictionaries, sets , tuples, lists and also  OOPS concepts along with machine learning concepts such as Naïve Bayes, SVM ,KNN, Linear Regression and Multiple Regression ,K-Means Clustering.
 
-### **Objective:**
+## ### **Objective:**
 The main objective is to   create exposure of Python basic concepts like Lists, Tuples, Dictionary, String operations, Sets, Object Oriented Programming .
 •	To find the longest string from the given input string without repeating characters.
 
@@ -21,11 +21,11 @@ The main objective is to   create exposure of Python basic concepts like Lists, 
 
 •	To create multi regression on the data set chosen and also evaluating the result using   RMSE and R2.
 
-**Task-1:** 
+### **Task-1:** 
 
 Finding the longest substring without repeated characters.
 
-**Approach:**
+### **Approach:**
 •	First take the input string from the user.
 
 •	Then initialize two strings one to store the given string and the other one to store the longest string.
@@ -40,11 +40,11 @@ Finding the longest substring without repeated characters.
 
 ![](https://github.com/konakallaANUSHA/python-deep-learning/blob/master/lab-1/SCREENSHOTS/T-1.png)
 
-**Task-2:**
+### **Task-2:**
 
 Create a dictionary for the list of tuples using keys as the names and values as subject . 
 
-**Approach:** 
+### **Approach:** 
 
 •	First we will consider the given list of tuples as an input .
 
@@ -60,7 +60,7 @@ Create a dictionary for the list of tuples using keys as the names and values as
 
 ![](https://github.com/konakallaANUSHA/python-deep-learning/blob/master/lab-1/SCREENSHOTS/T-2.png)
 
-**Task-3:**
+### **Task-3:**
 
 For the library  management system, we  created Five Classes “Book details”, “Person”, “Librarian”, “Allotment” and “Student”. 
 
@@ -70,11 +70,11 @@ Basically we have inherited the “Allotment” from  librarian, then student cl
 
 ![](https://github.com/konakallaANUSHA/python-deep-learning/blob/master/lab-1/SCREENSHOTS/T-3.png)
 
-**Task-4:** 
+### **Task-4:** 
 
 comparison of the clustering algorithms in scikit-learn using beautifulsoups.
 
-**Approach:**
+### **Approach:**
 
 •	Importing the Essential Libraries:
 
@@ -94,11 +94,11 @@ comparison of the clustering algorithms in scikit-learn using beautifulsoups.
 
 ![](https://github.com/konakallaANUSHA/python-deep-learning/blob/master/lab-1/SCREENSHOTS/T-4-CSV.png)
 
-**Task-5:**
+### **Task-5:**
 
 Apply classification algorithms like Naïve bayes and SVM and KNN on chosen dataset.
 
-Approach:
+### **Approach:**
 
 •	Firstly cleaning up the data and dealing with the null values and then by using the train¬¬_ test_ split ,  we are splitting the data into train data and test data.
 
@@ -113,11 +113,11 @@ Approach:
 
 ![](https://github.com/konakallaANUSHA/python-deep-learning/blob/master/lab-1/SCREENSHOTS/T-5-op.png)
 
-**Task-6:**
+### **Task-6:**
 
 Applying k-means and visualizing the dataset and also calculating the silhouette score.
 
-Approach:
+### **Approach:**
 
 •	We have used dataset named “car.csv”.
 
@@ -135,11 +135,11 @@ Approach:
 
 ![](https://github.com/konakallaANUSHA/python-deep-learning/blob/master/lab-1/SCREENSHOTS/T-6-OP.png)
 
-**Task-7:**
+### **Task-7:**
 
 Summarizing a text file by tokenizing and lemmatization on words and also finding top trigrams and also concatenating the sentences.
 
-Approach:
+### **Approach:**
 
 •	First we are importing the data using beautiful-soups and storing it into file and then applying tokenization, parts of speech, trigrams and lemmatization techniques using nltk librabry.
 
@@ -155,9 +155,11 @@ COLLECTED DATA WHICH IS SAVED TO FILE:
 
 ![](https://github.com/konakallaANUSHA/python-deep-learning/blob/master/lab-1/SCREENSHOTS/T-7-OP.png)
 
-**Task-8:**
+### **Task-8:**
 
 Performing Multiple Regression on the “house.csv” dataset and evaluating the model using RMSE and R2.
+
+### **Approach:**
 
 Imported the dataset and dealing with the null values
 
