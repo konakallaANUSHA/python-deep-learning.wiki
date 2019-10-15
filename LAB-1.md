@@ -149,6 +149,8 @@ Approach:
 
 ![](https://github.com/konakallaANUSHA/python-deep-learning/blob/master/lab-1/SCREENSHOTS/T-7-CODE.png)
 
+COLLECTED DATA WHICH IS SAVED TO FILE:
+
 ![](https://github.com/konakallaANUSHA/python-deep-learning/blob/master/lab-1/SCREENSHOTS/T-7-COLLECTED%20DATA.png)
 
 ![](https://github.com/konakallaANUSHA/python-deep-learning/blob/master/lab-1/SCREENSHOTS/T-7-OP.png)
