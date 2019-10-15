@@ -1,9 +1,15 @@
 # **PYTHON LAB-1**
 
-## **Introduction:**
+## **TEAM MEMBERS:**
+
+ANUSHA KONAKALLA-17
+
+PRATHYUSHA NARRA-25
+
+## **INTRODUCTION:**
 This lab documentation is all about the Python basic concepts like the  dictionaries, sets , tuples, lists and also  OOPS concepts along with machine learning concepts such as Naïve Bayes, SVM ,KNN, Linear Regression and Multiple Regression ,K-Means Clustering.
 
-## ### **Objective:**
+## ### **OBJECTIVE:**
 The main objective is to   create exposure of Python basic concepts like Lists, Tuples, Dictionary, String operations, Sets, Object Oriented Programming .
 •	To find the longest string from the given input string without repeating characters.
 
@@ -26,6 +32,7 @@ The main objective is to   create exposure of Python basic concepts like Lists, 
 Finding the longest substring without repeated characters.
 
 ### **Approach:**
+
 •	First take the input string from the user.
 
 •	Then initialize two strings one to store the given string and the other one to store the longest string.
