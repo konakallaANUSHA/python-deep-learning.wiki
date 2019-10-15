@@ -129,6 +129,14 @@ Approach:
 
 Performing Multiple Regression on the “house.csv” dataset and evaluating the model using RMSE and R2.
 
+Imported the dataset and dealing with the null values
+
+performing correlation with label 'PRICE' and dropping off the low correlated labels
+
+splitting the data for test and train purpose and fitting the model to train data
+
+predicting to the test data and calculating the R^2, RMSE, MSE and MAE values and plotting the scatterplot for predicted values and actual values.
+
 
 
 
