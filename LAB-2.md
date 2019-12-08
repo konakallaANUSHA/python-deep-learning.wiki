@@ -78,4 +78,4 @@ This lab report is about the Deep learning models and libraries. Machine learnin
 
 
 
-VIDEO L[VIDEO_LINK](https://youtu.be/dWyro1kmv2Y)INK: 
+[VIDEO_LINK: ](https://youtu.be/dWyro1kmv2Y) 
