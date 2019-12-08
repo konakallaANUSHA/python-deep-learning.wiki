@@ -4,6 +4,15 @@ This lab report is about the Deep learning models and libraries. Machine learnin
 
 ### TASK_1:Build a Sequential model using keras to implement Linear Regression using Breast_cancer dataset
 
+**Approach:**
+
+* Build a Sequential model using keras to implement Linear Regression 
+
+* For this purpose we have chosen Breast_cancer dataset, so that we have trained the model and to predict weather the patient has a breast cancer or not!
+
+* Imported the data and normalized the whole data using the standard scalar function and splited the data into x_train and y_train
+
+
 ### TASK_2:Implement Logistic Regression on hear_disease dataset
 
 ### TASK_3:Implement the image classification with CNN model on natural-images dataset
