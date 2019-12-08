@@ -54,13 +54,15 @@ This lab report is about the Deep learning models and libraries. Machine learnin
 
 * For the last dense layer specified neuron count as 8 coz, there are 8 different classes and chosen the softmax activation layer as it works on probability and works good for multi class classifications!
 
-* and finally plotted the loss and accuracy using the history object; the obtained accuracy is about 88.9%
+* and finally obtained the classification report and plotted the loss and accuracy using the history object; the obtained accuracy is about 88.9%
 
 ![](https://github.com/konakallaANUSHA/python-deep-learning/blob/master/LAB_2/SCREEN_SHOTS/T3_CODE.png)
 
 ![](https://github.com/konakallaANUSHA/python-deep-learning/blob/master/LAB_2/SCREEN_SHOTS/T3_history%20graph.png)
 
 ![](https://github.com/konakallaANUSHA/python-deep-learning/blob/master/LAB_2/SCREEN_SHOTS/T3_op.png)
+
+![](https://github.com/konakallaANUSHA/python-deep-learning/blob/master/LAB_2/SCREEN_SHOTS/classification%20report.png)
 
 ### TASK_4:Implement the text classification with CNN model on movie reviews dataset
 
