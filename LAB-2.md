@@ -75,3 +75,7 @@ This lab report is about the Deep learning models and libraries. Machine learnin
 * developed the auto encoder model with encoder and decoder layers and fitted the data with 50 epochs
 
 * Using the history label plotted the accuracy and loss graphs and using the encoder and decoder models which are constructed from corresponding layers plotted the encoded and decoded images using matplot!
+
+
+
+VIDEO L[VIDEO_LINK](https://youtu.be/dWyro1kmv2Y)INK: 
