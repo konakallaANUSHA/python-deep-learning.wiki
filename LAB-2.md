@@ -18,6 +18,14 @@ This lab report is about the Deep learning models and libraries. Machine learnin
 
 * By using the tensor-board callback function plotted the graph and scalars(loss&accuracy)
 
+![](https://github.com/konakallaANUSHA/python-deep-learning/blob/master/LAB_2/SCREEN_SHOTS/T1_code.png)
+
+![](https://github.com/konakallaANUSHA/python-deep-learning/blob/master/LAB_2/SCREEN_SHOTS/T1-graph.png)
+
+![](https://github.com/konakallaANUSHA/python-deep-learning/blob/master/LAB_2/SCREEN_SHOTS/T1_scalars.png)
+
+![](https://github.com/konakallaANUSHA/python-deep-learning/blob/master/LAB_2/SCREEN_SHOTS/T_1op.png)
+
 ### TASK_2:Implement Logistic Regression on hear_disease dataset
 
 * The task is to implement the logistic regression on hear_disease data set, that is to classify the persons who has heart disease and who don't!
@@ -27,6 +35,14 @@ This lab report is about the Deep learning models and libraries. Machine learnin
 * Developed a sequential model with 3 layers by relu, sigmoid activation layers and used an adam optimizer with a learning rate of 0.01 with 100 epochs , and evaluated on test data got an accuracy of 86.85%
 
 * By using the tensor-board callback function plotted the graph and scalars(loss&accuracy)
+
+![](https://github.com/konakallaANUSHA/python-deep-learning/blob/master/LAB_2/SCREEN_SHOTS/T2_code.png)
+
+![](https://github.com/konakallaANUSHA/python-deep-learning/blob/master/LAB_2/SCREEN_SHOTS/T2_graph.png)
+
+![](https://github.com/konakallaANUSHA/python-deep-learning/blob/master/LAB_2/SCREEN_SHOTS/T2_scalars.png)
+
+![](https://github.com/konakallaANUSHA/python-deep-learning/blob/master/LAB_2/SCREEN_SHOTS/T2_OP.png)
 
 ### TASK_3:Implement the image classification with CNN model on natural-images dataset
 
@@ -40,6 +56,12 @@ This lab report is about the Deep learning models and libraries. Machine learnin
 
 * and finally plotted the loss and accuracy using the history object; the obtained accuracy is about 88.9%
 
+![](https://github.com/konakallaANUSHA/python-deep-learning/blob/master/LAB_2/SCREEN_SHOTS/T3_CODE.png)
+
+![](https://github.com/konakallaANUSHA/python-deep-learning/blob/master/LAB_2/SCREEN_SHOTS/T3_history%20graph.png)
+
+![](https://github.com/konakallaANUSHA/python-deep-learning/blob/master/LAB_2/SCREEN_SHOTS/T3_op.png)
+
 ### TASK_4:Implement the text classification with CNN model on movie reviews dataset
 
 * The task is to implement the text classification with CNN model on movie reviews dataset
@@ -51,6 +73,12 @@ This lab report is about the Deep learning models and libraries. Machine learnin
 * For the last dense layer specified neuron count as 5 coz, there are 5 different classes and chosen the softmax activation layer as it works on probability and works good for multi class classifications!
 
 * The final accuracy we got is around 75%
+
+![](https://github.com/konakallaANUSHA/python-deep-learning/blob/master/LAB_2/SCREEN_SHOTS/T4_code.png)
+
+![](https://github.com/konakallaANUSHA/python-deep-learning/blob/master/LAB_2/SCREEN_SHOTS/T4_summary.png)
+
+![](https://github.com/konakallaANUSHA/python-deep-learning/blob/master/LAB_2/SCREEN_SHOTS/T4_op.png)
 
 ### TASK_5:Implement the text classification with LSTM model on movie reviews dataset
 
@@ -64,9 +92,19 @@ This lab report is about the Deep learning models and libraries. Machine learnin
 
 * The final accuracy we got is around 65%
 
+![](https://github.com/konakallaANUSHA/python-deep-learning/blob/master/LAB_2/SCREEN_SHOTS/T5_code.png)
+
+![](https://github.com/konakallaANUSHA/python-deep-learning/blob/master/LAB_2/SCREEN_SHOTS/T5_summary.png)
+
+![](https://github.com/konakallaANUSHA/python-deep-learning/blob/master/LAB_2/SCREEN_SHOTS/T5_op.png)
+
 ### TASK_6:Compare the results of CNN and LSTM models, for the text classification and describe, which model is best for the text classification based on your results. Tune the hyper-parameters to attain good accuracy and show the results.
 
 * When compared the results of TASK_4 and TASK_5 where the accuracies are 75% (for CNN for text classification) and 65% (for LSTM for text classification) I would say that for this particular data_set CNN worked best when compared with LSTM
+
+![](https://github.com/konakallaANUSHA/python-deep-learning/blob/master/LAB_2/SCREEN_SHOTS/T4_op.png)
+
+![](https://github.com/konakallaANUSHA/python-deep-learning/blob/master/LAB_2/SCREEN_SHOTS/T5_op.png)
 
 ### TASK_7:Apply Auto-encoders on MNIST dataset and show the encoding and decoding on a particular image.
 
@@ -74,8 +112,14 @@ This lab report is about the Deep learning models and libraries. Machine learnin
 
 * developed the auto encoder model with encoder and decoder layers and fitted the data with 50 epochs
 
-* Using the history label plotted the accuracy and loss graphs and using the encoder and decoder models which are constructed from corresponding layers plotted the encoded and decoded images using matplot!
+* Using the history label plotted the accuracy and loss graphs and using the encoder and decoder models which are constructed from corresponding layers plotted the encoded and decoded and encoded images using matplot!
 
+![](https://github.com/konakallaANUSHA/python-deep-learning/blob/master/LAB_2/SCREEN_SHOTS/T7_code1.png)
 
+![](https://github.com/konakallaANUSHA/python-deep-learning/blob/master/LAB_2/SCREEN_SHOTS/T7_code2.png)
+
+![](https://github.com/konakallaANUSHA/python-deep-learning/blob/master/LAB_2/SCREEN_SHOTS/T7_history_plots.png)
+
+![](https://github.com/konakallaANUSHA/python-deep-learning/blob/master/LAB_2/SCREEN_SHOTS/ip%2Cdecoded%2Cencoded%20images.png)
 
 [VIDEO_LINK: ](https://youtu.be/dWyro1kmv2Y) 
